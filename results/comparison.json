@@ -1,0 +1,32 @@
+{
+  "full": {
+    "size_mb": 255.5,
+    "speed_ms": 81.2,
+    "labels": [
+      "POSITIVE",
+      "NEGATIVE",
+      "NEGATIVE",
+      "POSITIVE",
+      "NEGATIVE",
+      "POSITIVE",
+      "NEGATIVE",
+      "POSITIVE"
+    ]
+  },
+  "quantized": {
+    "size_mb": 132.3,
+    "speed_ms": 66.5,
+    "labels": [
+      "POSITIVE",
+      "NEGATIVE",
+      "NEGATIVE",
+      "POSITIVE",
+      "NEGATIVE",
+      "POSITIVE",
+      "NEGATIVE",
+      "POSITIVE"
+    ]
+  },
+  "speedup": 1.22,
+  "label_agreement_pct": 100.0
+}

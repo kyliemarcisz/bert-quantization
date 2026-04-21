@@ -1,0 +1,47 @@
+{
+  "model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "precision": "float32 (full)",
+  "speed_ms": 289.7,
+  "results": [
+    {
+      "review": "This movie was absolutely fantastic, I loved every minute!",
+      "label": "POSITIVE",
+      "confidence": 100.0
+    },
+    {
+      "review": "Terrible film, complete waste of time and money.",
+      "label": "NEGATIVE",
+      "confidence": 100.0
+    },
+    {
+      "review": "The acting was great but the plot was confusing.",
+      "label": "NEGATIVE",
+      "confidence": 99.7
+    },
+    {
+      "review": "One of the best movies I have seen in years.",
+      "label": "POSITIVE",
+      "confidence": 100.0
+    },
+    {
+      "review": "I fell asleep halfway through, so boring.",
+      "label": "NEGATIVE",
+      "confidence": 100.0
+    },
+    {
+      "review": "A masterpiece of modern cinema.",
+      "label": "POSITIVE",
+      "confidence": 100.0
+    },
+    {
+      "review": "Disappointing. The trailer was better than the movie.",
+      "label": "NEGATIVE",
+      "confidence": 96.2
+    },
+    {
+      "review": "Surprisingly good! Exceeded all my expectations.",
+      "label": "POSITIVE",
+      "confidence": 100.0
+    }
+  ]
+}
